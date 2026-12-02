@@ -3,3 +3,20 @@
 
 }}/* distinct native RTL hospitality system */
 .ar-hospitality{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;direction:rtl;min-height:680px}.ar-hospitality h1{font-size:clamp(3rem,7vw,6.5rem);line-height:1.25}.ar-hospitality img{width:100%;height:570px;object-fit:cover}.ar-paths{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;direction:rtl}.ar-paths article{padding:1.5rem;background:#eadbca;border-top:3px solid var(--accent)}.ar-paths h3{font-size:1.4rem}.ar-order-panel{background:#6f4937;color:#fff;padding:3rem;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem}.ar-hours{display:grid;grid-template-columns:1fr 1fr;gap:1rem;border-block:1px solid var(--line);padding:1.5rem 0;direction:rtl}.ar-hours div{padding:1rem;border-right:2px solid var(--accent)}@media(max-width:760px){.ar-hospitality{grid-template-columns:1fr;gap:2rem}.ar-hospitality img{height:390px}.ar-paths{grid-template-columns:1fr}.ar-order-panel{grid-template-columns:1fr}.ar-hours{grid-template-columns:1fr}}
+
+/* Phase 1/2 stability layer — preserves the demo-specific design system. */
+html{overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.prototype-enquiry{margin:0 auto;padding:clamp(2rem,5vw,4rem);background:color-mix(in srgb,var(--accent) 12%,var(--paper));border-top:2px solid var(--accent)}
+.prototype-enquiry .prototype-inner{width:min(760px,100%);margin:0 auto}
+.prototype-enquiry h2{margin-top:0}
+.prototype-enquiry p{max-width:60ch;max-width:60ch}
+.prototype-enquiry form{display:grid;gap:1rem;margin-top:1.5rem}
+.prototype-enquiry label{font-size:.82rem;font-weight:700}
+.prototype-enquiry input,.prototype-enquiry textarea{width:100%;padding:.8rem 1rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;border-radius:0}
+.prototype-enquiry textarea{min-height:8rem;resize:vertical}
+.prototype-enquiry button{width:max-content;cursor:pointer;font:inherit}
+.prototype-status{min-height:1.5em;margin:.75rem 0 0;color:var(--accent);font-size:.82rem;font-weight:700}
+@media(max-width:760px){.prototype-enquiry{padding:2rem 1rem}.prototype-enquiry button{width:100%;justify-content:center}.prototype-enquiry input,.prototype-enquiry textarea{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
