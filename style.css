@@ -20,3 +20,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .prototype-status{min-height:1.5em;margin:.75rem 0 0;color:var(--accent);font-size:.82rem;font-weight:700}
 @media(max-width:760px){.prototype-enquiry{padding:2rem 1rem}.prototype-enquiry button{width:100%;justify-content:center}.prototype-enquiry input,.prototype-enquiry textarea{font-size:1rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Phase 3 demo-mode layer — provisional facts are clearly disclosed. */
+.demo-status{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--accent) 10%,var(--paper));color:var(--ink);padding:.8rem 0;font-size:.78rem}
+.demo-status .demo-status-inner{width:min(1180px,calc(100% - 40px));margin:0 auto;display:flex;gap:1rem;align-items:baseline}
+.demo-status strong{color:var(--accent);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.demo-status span{max-width:80ch}
+.operational-handoff{background:color-mix(in srgb,var(--accent) 9%,var(--paper));border:1px solid var(--line);padding:clamp(1.5rem,4vw,3rem)}
+.operational-handoff h2{max-width:16ch}
+.operational-handoff p{max-width:70ch}
+.operational-handoff ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 2rem;padding-left:1.2rem;margin:1.5rem 0 0}
+[dir="rtl"] .operational-handoff ul{padding-left:0;padding-right:1.2rem}
+@media(max-width:760px){.demo-status .demo-status-inner{width:min(100% - 28px,1180px);display:block}.demo-status strong{display:block;margin-bottom:.25rem}.operational-handoff ul{grid-template-columns:1fr}}
