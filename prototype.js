@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const status = form.querySelector('.prototype-status');
-      if (status) status.textContent = form.dataset.success || 'Prototype interaction completed locally.';
+      if (status) status.textContent = form.dataset.success || 'اكتمل التفاعل التجريبي ولم يتم إرسال أي طلب إلى المخبز.';
     });
   });
   document.querySelectorAll('[data-product]').forEach((link) => {

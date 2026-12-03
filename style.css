@@ -40,3 +40,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .de-table .product-action{margin-top:.25rem;font-size:.68rem}
 .de-table .catalogue-data{margin-top:.2rem}
 @media(max-width:760px){.product-action{min-height:2.75rem;padding-top:.45rem}.catalogue-data{font-size:.72rem}}
+
+/* Phase 6 accessibility layer. */
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.product-action:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:2px}
+[dir="rtl"] .skip{left:auto;right:12px}
