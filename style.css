@@ -32,3 +32,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .operational-handoff ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 2rem;padding-left:1.2rem;margin:1.5rem 0 0}
 [dir="rtl"] .operational-handoff ul{padding-left:0;padding-right:1.2rem}
 @media(max-width:760px){.demo-status .demo-status-inner{width:min(100% - 28px,1180px);display:block}.demo-status strong{display:block;margin-bottom:.25rem}.operational-handoff ul{grid-template-columns:1fr}}
+
+/* Phase 5 catalogue layer — item data remains clearly provisional. */
+.catalogue-data{display:block;margin-top:.55rem;color:var(--muted);font-size:.7rem;line-height:1.45}
+.product-action{display:inline-block;margin-top:.75rem;color:var(--accent);font-size:.72rem;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+.product-action:hover{opacity:.75}
+.de-table .product-action{margin-top:.25rem;font-size:.68rem}
+.de-table .catalogue-data{margin-top:.2rem}
+@media(max-width:760px){.product-action{min-height:2.75rem;padding-top:.45rem}.catalogue-data{font-size:.72rem}}
